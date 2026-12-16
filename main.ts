@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { isAbsolute, resolve } from "node:path";
 
-const line = "3am, fourth visit. The cheese is sticking to its story.";
+const line = "3am: forgot why you opened me. Leftovers formed a union.";
 
 if (line.length < 1 || line.length > 160) {
   throw new Error("entry line must be 1-160 characters");
